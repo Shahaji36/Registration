@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Application Form</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<header>
+    <h2>Student Portal</h2>
+    <p>Online Registration System</p>
+</header>
+
+<main>
+    <div class="heading">
+        <h1>Student Registration</h1>
+        <p>Fill in the details to complete your application.</p>
+    </div>
+
+    <form id="regForm" action="register.php" method="post">
+
+        <section>
+            <h2>01. Personal Details</h2>
+
+            <div class="grid">
+                <label>
+                    Full Name
+                    <input type="text" name="name"
+                           placeholder="Enter full name" required>
+                </label>
+
+                <label>
+                    Email Address
+                    <input type="email" name="email"
+                           placeholder="Enter email" required>
+                </label>
+
+                <label>
+                    Mobile Number
+                    <input type="tel" name="phone"
+                           pattern="[0-9]{10}"
+                           placeholder="10 digit number" required>
+                </label>
+
+                <label>
+                    Date of Birth
+                    <input type="date" name="dob" required>
+                </label>
+
+                <div class="wide">
+                    <p>Gender</p>
+                    <label class="choice">
+                        <input type="radio" name="gender"
+                               value="Male" required> Male
+                    </label>
+                    <label class="choice">
+                        <input type="radio" name="gender"
+                               value="Female"> Female
+                    </label>
+                    <label class="choice">
+                        <input type="radio" name="gender"
+                               value="Other"> Other
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>02. Academic Details</h2>
+
+            <div class="grid">
+                <label>
+                    Course
+                    <select name="course" required>
+                        <option value="">Select Course</option>
+                        <option>B.E. Computer Science</option>
+                        <option>B.E. Information Science</option>
+                        <option>BCA</option>
+                        <option>B.Sc</option>
+                        <option>MCA</option>
+                    </select>
+                </label>
+
+                <label>
+                    Year of Study
+                    <select name="year" required>
+                        <option value="">Select Year</option>
+                        <option>First Year</option>
+                        <option>Second Year</option>
+                        <option>Third Year</option>
+                        <option>Final Year</option>
+                    </select>
+                </label>
+
+                <label>
+                    College Name
+                    <input type="text" name="college"
+                           placeholder="Enter college name" required>
+                </label>
+
+                <label>
+                    Previous Qualification
+                    <select name="qualification" required>
+                        <option value="">Select Qualification</option>
+                        <option>SSLC</option>
+                        <option>PUC</option>
+                        <option>Diploma</option>
+                        <option>Other</option>
+                    </select>
+                </label>
+            </div>
+        </section>
+
+        <section>
+            <h2>03. Address Details</h2>
+
+            <div class="grid">
+                <label class="wide">
+                    Complete Address
+                    <textarea name="address" rows="3"
+                              placeholder="Enter your address"
+                              required></textarea>
+                </label>
+
+                <label>
+                    City
+                    <input type="text" name="city" required>
+                </label>
+
+                <label>
+                    State
+                    <input type="text" name="state" required>
+                </label>
+
+                <label>
+                    PIN Code
+                    <input type="text" name="pin"
+                           pattern="[0-9]{6}"
+                           placeholder="6 digit PIN" required>
+                </label>
+            </div>
+        </section>
+
+        <section>
+            <h2>04. Additional Information</h2>
+
+            <label>
+                Skills
+                <input type="text" name="skills"
+                       placeholder="Example: HTML, Python, Java">
+            </label>
+
+            <label>
+                Why do you want to join this course?
+                <textarea name="reason" rows="3"
+                          placeholder="Write your reason"></textarea>
+            </label>
+
+            <label class="choice agree">
+                <input type="checkbox" name="agree"
+                       value="Yes" required>
+                I confirm that the information provided is correct.
+            </label>
+        </section>
+
+        <button type="submit" id="submitBtn">
+            Submit Application
+        </button>
+
+        <button type="reset" class="reset">
+            Clear Form
+        </button>
+
+    </form>
+
+    <div id="result"></div>
+</main>
+
+<footer>
+    <p>&copy; 2026 Student Portal | Online Registration</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="Script2.js"></script>
+
+</body>
+</html>
